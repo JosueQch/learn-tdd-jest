@@ -1,0 +1,28 @@
+{
+  "name": "checkoutdetail",
+  "version": "1.0.0",
+  "description": "This project process payload from CIP useful for webcheckout",
+  "main": "app.ts",
+  "scripts": {
+    "test": "jest --coverage",
+    "start": "ts-node src/server.ts"
+  },
+  "keywords": [
+    "jest",
+    "node",
+    "checkoutdetail"
+  ],
+  "author": "Josue",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/jest": "^30.0.0",
+    "jest": "^30.1.3",
+    "supertest": "^7.1.4",
+    "ts-jest": "^29.4.1",
+    "ts-node": "^10.9.2"
+  }
+}
